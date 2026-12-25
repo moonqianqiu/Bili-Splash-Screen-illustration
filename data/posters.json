@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:02:57Z",
+  "updated": "2026-12-25T12:14:56Z",
   "items": {
     "0010": {
       "id": 10,
@@ -8,6 +8,14 @@
       "file": "images/0010-BW-2020.png",
       "url": "https://i0.hdslb.com/bfs/archive/e2d2f57e08b511d1a47203859f7bddb4ef9d4e16.png",
       "first_seen": "2026-12-25"
+    },
+    "0011": {
+      "id": 11,
+      "name": "Bilibili 11周年 2233",
+      "hash": "34b6ff05c2d1dfa3f6c4b226b9c91eb9",
+      "file": "images/0011-Bilibili-11周年-2233.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
     },
     "0012": {
       "id": 12,
@@ -41,6 +49,14 @@
       "url": "https://i0.hdslb.com/bfs/archive/351c02ba3f75f5eaa107c68ddf2222d74521773a.png",
       "first_seen": "2026-12-25"
     },
+    "0016": {
+      "id": 16,
+      "name": "Bilibili 11周年",
+      "hash": "ad7bb6b7fd542862f093dedad32b7af3",
+      "file": "images/0013-Bilibili-11周年.png",
+      "first_seen": "2022-04-01",
+      "source": "zjkwdy/bili_app_splash"
+    },
     "0017": {
       "id": 17,
       "name": "slogan",
@@ -48,6 +64,110 @@
       "file": "images/0017-slogan.png",
       "url": "https://i0.hdslb.com/bfs/archive/06543a163e2a4e0189b12e3025f9c1d69203ed6d.png",
       "first_seen": "2026-12-25"
+    },
+    "0018": {
+      "id": 18,
+      "name": "2020中秋",
+      "hash": "8eb8a753b2816d5b12379a0004164298",
+      "file": "images/0018-2020中秋.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0019": {
+      "id": 19,
+      "name": "2020万圣节",
+      "hash": "a3a78cc05d5ad164c7ba37986f4dba75",
+      "file": "images/0019-2020万圣节.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0020": {
+      "id": 20,
+      "name": "2020圣诞节",
+      "hash": "c996585b6ba34e6dbeeaf83c1480195f",
+      "file": "images/0032-圣诞节1.0.jpg",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0021": {
+      "id": 21,
+      "name": "2021元旦",
+      "hash": "f755adfec100981714a02c6301acecc2",
+      "file": "images/0021-2021元旦.jpg",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0022": {
+      "id": 22,
+      "name": "2021春节-1",
+      "hash": "138f1b4900f24c4cda268b2f30a42397",
+      "file": "images/0022-2021春节-1.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0023": {
+      "id": 23,
+      "name": "2021春节-2",
+      "hash": "5b09e12feca6d516ce3d102de27e79bc",
+      "file": "images/0023-2021春节-2.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0024": {
+      "id": 24,
+      "name": "2021春节-3",
+      "hash": "e2d605dce0027ee68d92ca7ec544bdb2",
+      "file": "images/0024-2021春节-3.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0025": {
+      "id": 25,
+      "name": "2021春节-4",
+      "hash": "00a5ada7677b1a08252eba771ef24a67",
+      "file": "images/0025-2021春节-4.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0026": {
+      "id": 26,
+      "name": "2021春节-5",
+      "hash": "c5d8563c387148fb652dd65cc7297592",
+      "file": "images/0026-2021春节-5.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0027": {
+      "id": 27,
+      "name": "2021春节-6",
+      "hash": "40b354dd21a851ffc4c305b9ca820e76",
+      "file": "images/0027-2021春节-6.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0028": {
+      "id": 28,
+      "name": "2021春节-7",
+      "hash": "43096e73adbf2d053798d6ae7de5cac9",
+      "file": "images/0028-2021春节-7.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0029": {
+      "id": 29,
+      "name": "2021春节-8",
+      "hash": "ab5059c1e6d0af76242812161c5c8c16",
+      "file": "images/0029-2021春节-8.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0030": {
+      "id": 30,
+      "name": "在每个领域闪耀",
+      "hash": "1602207bedd8a18ee7cfc434c75b1c0c",
+      "file": "images/0035-妇女节.jpg",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
     },
     "0031": {
       "id": 31,
@@ -113,6 +233,22 @@
       "url": "https://i0.hdslb.com/bfs/feed-admin/e4293664ca0142766694155a2d879f45a8c11262.webp",
       "first_seen": "2026-12-25"
     },
+    "0039": {
+      "id": 39,
+      "name": "2021愚人节",
+      "hash": "8e577b32765376120476bd48d990cd50",
+      "file": "images/0039-2021愚人节.jpg",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0040": {
+      "id": 40,
+      "name": "你感兴趣的视频都在B站",
+      "hash": "1de34e746062418b5d11a22bda805256",
+      "file": "images/0040-你感兴趣的视频都在B站.png",
+      "first_seen": "2021-05-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
     "0041": {
       "id": 41,
       "name": "劳动节",
@@ -120,6 +256,14 @@
       "file": "images/0041-劳动节.webp",
       "url": "https://i0.hdslb.com/bfs/feed-admin/416e1f992f0c7c897dd0196653388ca1e728404c.webp",
       "first_seen": "2026-12-25"
+    },
+    "0042": {
+      "id": 42,
+      "name": "2021高考",
+      "hash": "b3cc46a6a5210029a808e9346c80674f",
+      "file": "images/0042-2021高考.jpg",
+      "first_seen": "2021-06-04",
+      "source": "zjkwdy/bili_app_splash"
     },
     "0043": {
       "id": 43,
@@ -161,6 +305,150 @@
       "url": "https://i0.hdslb.com/bfs/feed-admin/738955da38e11bdff3ffa3ca4790f66b5539a63a.webp",
       "first_seen": "2026-12-25"
     },
+    "0048": {
+      "id": 48,
+      "name": "十一年相伴",
+      "hash": "20846cea54c40e7dda035c9a2357fbf4",
+      "file": "images/0048-十一年相伴.jpg",
+      "first_seen": "2021-08-15",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0049": {
+      "id": 49,
+      "name": "2021中秋",
+      "hash": "15de914edf556c59a33b9536243d754a",
+      "file": "images/0049-2021中秋.jpg",
+      "first_seen": "2021-09-18",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0050": {
+      "id": 50,
+      "name": "2021万圣节",
+      "hash": "214f86aa3be45a2f4a9ef5d6786b870f",
+      "file": "images/0050-2021万圣节.jpg",
+      "first_seen": "2021-10-29",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0051": {
+      "id": 51,
+      "name": "弹幕100亿",
+      "hash": "2301bc9cce14b6fe8d91c3bab3a0b082",
+      "file": "images/0051-弹幕100亿.png",
+      "first_seen": "2021-11-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0052": {
+      "id": 52,
+      "name": "2021圣诞节",
+      "hash": "0c81f463043c8595994c81afe0fc4268",
+      "file": "images/0052-2021圣诞节.jpg",
+      "first_seen": "2021-12-24",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0053": {
+      "id": 53,
+      "name": "2022元旦",
+      "hash": "c35fc7919002b29e517a0e224b2be227",
+      "file": "images/0053-2022元旦.png",
+      "first_seen": "2021-12-31",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0054": {
+      "id": 54,
+      "name": "2022春节 除夕",
+      "hash": "d2bb42d25322d6bfa00d1dafcce1b072",
+      "file": "images/0054-2022春节-除夕.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0055": {
+      "id": 55,
+      "name": "2022春节 初一",
+      "hash": "d0f046fe6a3d51a48c6130b83477cc5f",
+      "file": "images/0055-2022春节-初一.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0056": {
+      "id": 56,
+      "name": "2022春节 初二",
+      "hash": "96bef7709525649ae0473ae32115e75b",
+      "file": "images/0056-2022春节-初二.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0057": {
+      "id": 57,
+      "name": "2022春节 初三",
+      "hash": "515ce142e99cdd562d129f2bb9951c8d",
+      "file": "images/0057-2022春节-初三.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0058": {
+      "id": 58,
+      "name": "2022春节 初四",
+      "hash": "d5673a941d3ac3b90a40841ce3169105",
+      "file": "images/0058-2022春节-初四.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0059": {
+      "id": 59,
+      "name": "2022春节 初五",
+      "hash": "d9d9a37655a72ad7af059447e00f2d6c",
+      "file": "images/0059-2022春节-初五.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0060": {
+      "id": 60,
+      "name": "2022春节 初六",
+      "hash": "ef79fb58969793cb950cf2a4ee95d6bc",
+      "file": "images/0060-2022春节-初六.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0061": {
+      "id": 61,
+      "name": "2022春节 初七",
+      "hash": "4d5b4601966744e23f769b10e81aa07a",
+      "file": "images/0061-2022春节-初七.jpg",
+      "first_seen": "2022-01-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0063": {
+      "id": 63,
+      "name": "你感兴趣的视频都在B站-2233",
+      "hash": "1f578c6da8647f9e6a9d2f3c44281d7e",
+      "file": "images/0063-你感兴趣的视频都在B站-2233.jpg",
+      "first_seen": "2022-04-27",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0064": {
+      "id": 64,
+      "name": "2022劳动节",
+      "hash": "d5b6f57b53a9ae1179e2598ee35b8a04",
+      "file": "images/0064-2022劳动节.jpg",
+      "first_seen": "2022-04-29",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0065": {
+      "id": 65,
+      "name": "2022端午",
+      "hash": "410b3e12f8a2f7017ef5ceb3537b56af",
+      "file": "images/0065-2022端午.png",
+      "first_seen": "2022-06-02",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0066": {
+      "id": 66,
+      "name": "2022高考",
+      "hash": "4a7212896476cc299d50b67851087054",
+      "file": "images/0066-2022高考.jpg",
+      "first_seen": "2022-06-07",
+      "source": "zjkwdy/bili_app_splash"
+    },
     "0067": {
       "id": 67,
       "name": "Bilibili 13周年",
@@ -168,6 +456,342 @@
       "file": "images/0067-Bilibili-13周年.webp",
       "url": "https://i0.hdslb.com/bfs/feed-admin/6d096ce2d9518469ef5c335e2fba318ff0630a46.webp",
       "first_seen": "2026-12-25"
+    },
+    "0069": {
+      "id": 69,
+      "name": "十二年相伴",
+      "hash": "e0187a2285ab2fa20613d4fa11e408ab",
+      "file": "images/0069-十二年相伴.png",
+      "first_seen": "2022-08-15",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0070": {
+      "id": 70,
+      "name": "2022中秋",
+      "hash": "e21852e5f6310d1b7ba9ce1f932538c3",
+      "file": "images/0070-2022中秋.jpg",
+      "first_seen": "2022-09-10",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0071": {
+      "id": 71,
+      "name": "不忘初心 砥砺前行",
+      "hash": "bf8773a86469bd7ff49b29a2f312c7de",
+      "file": "images/0071-不忘初心-砥砺前行.jpg",
+      "first_seen": "2022-09-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0072": {
+      "id": 72,
+      "name": "2022万圣节",
+      "hash": "96850eaece36f3a32bf3352e91bca160",
+      "file": "images/0072-2022万圣节.jpg",
+      "first_seen": "2022-10-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0073": {
+      "id": 73,
+      "name": "2022圣诞节",
+      "hash": "d42e43699d9a9de8e7ff9a15740c0ef7",
+      "file": "images/0073-2022圣诞节.webp",
+      "first_seen": "2022-12-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0074": {
+      "id": 74,
+      "name": "2023元旦",
+      "hash": "5d3458083b8ac3ce914864cc7acf5562",
+      "file": "images/0074-2023元旦.webp",
+      "first_seen": "2022-12-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0075": {
+      "id": 75,
+      "name": "2023春节-1",
+      "hash": "29586996ed9603a4c0868e3cbfbd4e04",
+      "file": "images/0075-2023春节-1.webp",
+      "first_seen": "2023-01-19",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0076": {
+      "id": 76,
+      "name": "2023春节-2",
+      "hash": "65d4be2be18a8bfefb8b29fe952446e1",
+      "file": "images/0076-2023春节-2.webp",
+      "first_seen": "2023-01-19",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0077": {
+      "id": 77,
+      "name": "2023春节-3",
+      "hash": "86405058fa3669bdb2f36465c1090b94",
+      "file": "images/0077-2023春节-3.webp",
+      "first_seen": "2023-01-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0078": {
+      "id": 78,
+      "name": "2023春节-4",
+      "hash": "720ada0cbce32852fb87d46572654794",
+      "file": "images/0078-2023春节-4.webp",
+      "first_seen": "2023-01-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0079": {
+      "id": 79,
+      "name": "2023春节-5",
+      "hash": "4860fcec33129fed5f80a129d3b564cd",
+      "file": "images/0079-2023春节-5.webp",
+      "first_seen": "2023-01-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0080": {
+      "id": 80,
+      "name": "2023春节-6",
+      "hash": "99c36b15b44b7214bd74a260938d7ce5",
+      "file": "images/0080-2023春节-6.webp",
+      "first_seen": "2023-01-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0081": {
+      "id": 81,
+      "name": "2023春节-7",
+      "hash": "e597337a5ac89d35398b23898b0e704c",
+      "file": "images/0081-2023春节-7.webp",
+      "first_seen": "2023-01-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0082": {
+      "id": 82,
+      "name": "2023春节-8",
+      "hash": "17e3369329e8ca135042331e9b2bcc69",
+      "file": "images/0082-2023春节-8.webp",
+      "first_seen": "2023-01-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0083": {
+      "id": 83,
+      "name": "2023元宵节",
+      "hash": "81b020695b9101102606d8b1ee446d41",
+      "file": "images/0083-2023元宵节.webp",
+      "first_seen": "2023-02-04",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0085": {
+      "id": 85,
+      "name": "2023清明节",
+      "hash": "ccd30ccb5db81d11dcca8791dbee702e",
+      "file": "images/0085-2023清明节.webp",
+      "first_seen": "2023-04-04",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0086": {
+      "id": 86,
+      "name": "2023劳动节",
+      "hash": "6110b256a887b9b8ad14e52ea6ed0d53",
+      "file": "images/0086-2023劳动节.webp",
+      "first_seen": "2023-04-28",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0087": {
+      "id": 87,
+      "name": "2023高考",
+      "hash": "d8ee2240ca2ba43a81046a534a03edfd",
+      "file": "images/0087-2023高考.webp",
+      "first_seen": "2023-06-06",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0088": {
+      "id": 88,
+      "name": "2023端午",
+      "hash": "572aedf353574767079246c2871a2dfe",
+      "file": "images/0088-2023端午.webp",
+      "first_seen": "2023-06-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0089": {
+      "id": 89,
+      "name": "十三年相伴",
+      "hash": "d4d6cdc28ecc64190064639a85c2f12f",
+      "file": "images/0089-十三年相伴.webp",
+      "first_seen": "2023-08-15",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0090": {
+      "id": 90,
+      "name": "如你一般的人-1",
+      "hash": "efa6968a50e5b6c2590298bb542a46f7",
+      "file": "images/0090-如你一般的人-1.webp",
+      "first_seen": "2023-08-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0091": {
+      "id": 91,
+      "name": "如你一般的人-2",
+      "hash": "3a6e47d71621b5e45dfdcf65239e7ad7",
+      "file": "images/0091-如你一般的人-2.webp",
+      "first_seen": "2023-08-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0092": {
+      "id": 92,
+      "name": "如你一般的人-3",
+      "hash": "e48e85aa05de072f22915c5182c77fc6",
+      "file": "images/0092-如你一般的人-3.webp",
+      "first_seen": "2023-08-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0093": {
+      "id": 93,
+      "name": "如你一般的人-4",
+      "hash": "7a310283902b2edf336f7c6e44c1f186",
+      "file": "images/0093-如你一般的人-4.webp",
+      "first_seen": "2023-08-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0094": {
+      "id": 94,
+      "name": "如你一般的人-5",
+      "hash": "78cb7eeacfeef2012882f857a715462d",
+      "file": "images/0094-如你一般的人-5.webp",
+      "first_seen": "2023-08-21",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0095": {
+      "id": 95,
+      "name": "2023教师节",
+      "hash": "67f7fc954bc8bde77ed15027fac1cee3",
+      "file": "images/0095-2023教师节.webp",
+      "first_seen": "2023-09-08",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0096": {
+      "id": 96,
+      "name": "2023中秋",
+      "hash": "0113a51f88927fe66b516254a7f4f896",
+      "file": "images/0096-2023中秋.webp",
+      "first_seen": "2023-09-27",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0097": {
+      "id": 97,
+      "name": "2023重阳节",
+      "hash": "fed922d0850cd809e3b23f27e1fc36ee",
+      "file": "images/0097-2023重阳节.webp",
+      "first_seen": "2023-10-22",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0098": {
+      "id": 98,
+      "name": "2023万圣节",
+      "hash": "511f6ecc421298d553c35317d01a3fbd",
+      "file": "images/0098-2023万圣节.webp",
+      "first_seen": "2023-10-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0100": {
+      "id": 100,
+      "name": "2024元旦",
+      "hash": "a0d4161bc9e3e1b6d40427b021d487a4",
+      "file": "images/0100-2024元旦.webp",
+      "first_seen": "2023-12-29",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0101": {
+      "id": 101,
+      "name": "2024春节1",
+      "hash": "1e897dcd5932001bdf94d3a4030dbe50",
+      "file": "images/0101-2024春节1.webp",
+      "first_seen": "2024-01-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0102": {
+      "id": 102,
+      "name": "2024春节2",
+      "hash": "cc8a187db60fb57361d034a9ccac52ac",
+      "file": "images/0102-2024春节2.webp",
+      "first_seen": "2024-01-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0103": {
+      "id": 103,
+      "name": "2024春节3",
+      "hash": "5e6fc01ae5417f3b176077ecb8166b4a",
+      "file": "images/0103-2024春节3.webp",
+      "first_seen": "2024-01-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0104": {
+      "id": 104,
+      "name": "2024春节4",
+      "hash": "35d191cf4917ebed27b5e4488c6b8369",
+      "file": "images/0104-2024春节4.webp",
+      "first_seen": "2024-01-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0105": {
+      "id": 105,
+      "name": "2024春节3",
+      "hash": "5e6fc01ae5417f3b176077ecb8166b4a",
+      "file": "images/0103-2024春节3.webp",
+      "first_seen": "2024-01-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0106": {
+      "id": 106,
+      "name": "2024春节1",
+      "hash": "1e897dcd5932001bdf94d3a4030dbe50",
+      "file": "images/0101-2024春节1.webp",
+      "first_seen": "2024-01-30",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0107": {
+      "id": 107,
+      "name": "2024春节2",
+      "hash": "cc8a187db60fb57361d034a9ccac52ac",
+      "file": "images/0102-2024春节2.webp",
+      "first_seen": "2024-01-31",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0108": {
+      "id": 108,
+      "name": "2024春节4",
+      "hash": "35d191cf4917ebed27b5e4488c6b8369",
+      "file": "images/0104-2024春节4.webp",
+      "first_seen": "2024-02-01",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0109": {
+      "id": 109,
+      "name": "2024元宵节",
+      "hash": "9e201791544d9edf2cf9cb5129d6b7bd",
+      "file": "images/0109-2024元宵节.webp",
+      "first_seen": "2024-02-09",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0110": {
+      "id": 110,
+      "name": "2024妇女节",
+      "hash": "01c5215b60e6f9fd7311b0b215a2e94d",
+      "file": "images/0110-2024妇女节.webp",
+      "first_seen": "2024-03-07",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0111": {
+      "id": 111,
+      "name": "2024清明节",
+      "hash": "fdba5d96b9d28d8566e86074974a6db1",
+      "file": "images/0111-2024清明节.webp",
+      "first_seen": "2024-04-02",
+      "source": "zjkwdy/bili_app_splash"
+    },
+    "0112": {
+      "id": 112,
+      "name": "2024劳动节",
+      "hash": "0a5d0e69963ac31ec533ada53b430f2a",
+      "file": "images/0112-2024劳动节.webp",
+      "first_seen": "2024-05-01",
+      "source": "zjkwdy/bili_app_splash"
     },
     "0113": {
       "id": 113,

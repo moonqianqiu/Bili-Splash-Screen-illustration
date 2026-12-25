@@ -4,7 +4,7 @@
 
 每周检查一次 B 站开屏接口 `app.bilibili.com/x/v2/splash/brand/list`，把新增或内容有变化的官方开屏品牌插画下载到 `images/`，并记录到 `data/posters.json`；没有变化时不产生提交。
 
-2024-06 ～ 2026-09 的 31 条历史记录回填自上游 [AIboy996/bilibili_poster](https://github.com/AIboy996/bilibili_poster) 的清单，图片仍从 B 站 CDN 下载原图。
+2024-06 ～ 2026-09 的 31 条历史记录回填自上游 [AIboy996/bilibili_poster](https://github.com/AIboy996/bilibili_poster) 的清单，图片仍从 B 站 CDN 下载原图；更早的 78 条（id 0011–0112 区间）回填自 [zjkwdy/bili_app_splash](https://github.com/zjkwdy/bili_app_splash)，标题按画面内容整理，`first_seen` 取该仓库首次收录日期。
 
 ## 目录
 
