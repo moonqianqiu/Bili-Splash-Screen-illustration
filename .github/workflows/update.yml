@@ -1,9 +1,9 @@
-name: 更新开屏插画
+name: Update posters
 
 on:
   schedule:
-    # 每 3 天一次，UTC 00:00（北京时间 08:00）；月份交界处间隔可能略有浮动
-    - cron: '0 0 */3 * *'
+    # Weekly on Monday, 00:00 UTC (08:00 Beijing time)
+    - cron: '0 0 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -17,28 +17,28 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     steps:
-      # 仓库为 sha256 对象格式，actions/checkout 无法拉取，改为手动浅克隆
-      - name: 拉取仓库
+      # The repository uses SHA-256 object format, which actions/checkout cannot fetch, so clone manually.
+      - name: Clone repository
         run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" repo
 
-      - name: 抓取并归档
+      - name: Fetch and archive posters
         working-directory: repo
         run: python3 scripts/update.py
 
-      - name: 有变化时提交
+      - name: Commit if changed
         working-directory: repo
         run: |
           git add -A
           if git diff --cached --quiet; then
-            echo "没有变化，跳过提交"
+            echo "No changes, skip commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           added=$(git diff --cached --name-only --diff-filter=A -- images/ | sed 's|images/||' | tr '\n' ' ' | sed 's/ *$//')
-          msg="更新开屏插画收藏"
+          msg="Update poster collection"
           if [ -n "$added" ]; then
-            msg="新增：$added"
+            msg="Add: $added"
           fi
           git commit -m "$msg"
           git push

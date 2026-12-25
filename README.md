@@ -2,7 +2,7 @@
 
 **哔哩哔哩开屏插画（海报）收藏**。
 
-每 3 天检查一次 B 站开屏接口 `app.bilibili.com/x/v2/splash/brand/list`，把新增或内容有变化的官方开屏品牌插画下载到 `images/`，并记录到 `data/posters.json`；没有变化时不产生提交。
+每周检查一次 B 站开屏接口 `app.bilibili.com/x/v2/splash/brand/list`，把新增或内容有变化的官方开屏品牌插画下载到 `images/`，并记录到 `data/posters.json`；没有变化时不产生提交。
 
 ## 目录
 
