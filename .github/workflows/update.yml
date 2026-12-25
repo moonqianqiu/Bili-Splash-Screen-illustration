@@ -17,17 +17,16 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
+      # 仓库为 sha256 对象格式，actions/checkout 无法拉取，改为手动浅克隆
+      - name: 拉取仓库
+        run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" repo
 
       - name: 抓取并归档
-        id: collect
+        working-directory: repo
         run: python3 scripts/update.py
 
       - name: 有变化时提交
+        working-directory: repo
         run: |
           git add -A
           if git diff --cached --quiet; then
